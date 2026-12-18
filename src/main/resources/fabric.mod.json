@@ -1,0 +1,48 @@
+{
+	"schemaVersion": 1,
+	"id": "terrariapotions",
+	"version": "${version}",
+	"name": "Terraria Potions",
+	"description": "Adds 3 Potions from Terraria. Recall, Wormhole and Teleportation potions",
+	"authors": [
+		"Baybars"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/terrariapotions/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.baybars.terrariapotions.TerrariaPotions"
+		],
+		"client": [
+			"com.baybars.terrariapotions.client.TerrariaPotionsClient"
+		],
+		"fabric-datagen": [
+			"com.baybars.terrariapotions.client.TerrariaPotionsDataGenerator"
+		],
+		"modmenu": [
+			"com.baybars.terrariapotions.client.config.ModMenuIntegration"
+		]
+	},
+	"suggests": {
+		"modmenu": "*",
+		"cloth-config": "*"
+	},
+	"mixins": [
+		"terrariapotions.mixins.json",
+		{
+			"config": "terrariapotions.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

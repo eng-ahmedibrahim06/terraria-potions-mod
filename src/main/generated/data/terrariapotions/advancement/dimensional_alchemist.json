@@ -1,0 +1,39 @@
+{
+  "parent": "terrariapotions:root",
+  "criteria": {
+    "has_all_potions": {
+      "conditions": {
+        "items": [
+          {
+            "items": "terrariapotions:recall_potion"
+          },
+          {
+            "items": "terrariapotions:wormhole_potion"
+          },
+          {
+            "items": "terrariapotions:teleportation_potion"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.terrariapotions.dimensional_alchemist.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:ender_eye"
+    },
+    "title": {
+      "translate": "advancements.terrariapotions.dimensional_alchemist.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_all_potions"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

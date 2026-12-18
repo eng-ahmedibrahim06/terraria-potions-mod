@@ -1,0 +1,55 @@
+{
+  "criteria": {
+    "has_recall": {
+      "conditions": {
+        "items": [
+          {
+            "items": "terrariapotions:recall_potion"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_teleportation": {
+      "conditions": {
+        "items": [
+          {
+            "items": "terrariapotions:teleportation_potion"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_wormhole": {
+      "conditions": {
+        "items": [
+          {
+            "items": "terrariapotions:wormhole_potion"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:gui/advancements/backgrounds/adventure",
+    "description": {
+      "translate": "advancements.terrariapotions.root.description"
+    },
+    "icon": {
+      "id": "terrariapotions:recall_potion"
+    },
+    "title": {
+      "translate": "advancements.terrariapotions.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_recall",
+      "has_wormhole",
+      "has_teleportation"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

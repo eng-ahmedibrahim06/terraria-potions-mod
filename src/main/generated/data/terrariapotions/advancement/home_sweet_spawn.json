@@ -1,0 +1,30 @@
+{
+  "parent": "terrariapotions:root",
+  "criteria": {
+    "drank_recall": {
+      "conditions": {
+        "item": {
+          "items": "terrariapotions:recall_potion"
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.terrariapotions.home_sweet_spawn.description"
+    },
+    "icon": {
+      "id": "terrariapotions:recall_potion"
+    },
+    "title": {
+      "translate": "advancements.terrariapotions.home_sweet_spawn.title"
+    }
+  },
+  "requirements": [
+    [
+      "drank_recall"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "com.baybars.terrariapotions.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"MouseHandlerMixin",
+		"MinecraftClientMixin",
+		"AbstractClientPlayerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

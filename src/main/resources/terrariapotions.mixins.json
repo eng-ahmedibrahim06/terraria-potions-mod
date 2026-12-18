@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "com.baybars.terrariapotions.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"ServerPlayNetworkMixin",
+		"RecipeMapAccessor",
+		"RecipeManagerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

@@ -1,0 +1,30 @@
+{
+  "parent": "terrariapotions:root",
+  "criteria": {
+    "drank_teleportation": {
+      "conditions": {
+        "item": {
+          "items": "terrariapotions:teleportation_potion"
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.terrariapotions.roll_the_dice.description"
+    },
+    "icon": {
+      "id": "terrariapotions:teleportation_potion"
+    },
+    "title": {
+      "translate": "advancements.terrariapotions.roll_the_dice.title"
+    }
+  },
+  "requirements": [
+    [
+      "drank_teleportation"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
